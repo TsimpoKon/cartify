@@ -8,7 +8,7 @@ test('customer shops and checks out',async({page})=>{
  await page.getByLabel('Password').fill('Browser-password-123');
  await page.getByRole('button',{name:'Create account'}).click();
  await expect(page.getByRole('heading',{name:'Studio Headphones'})).toBeVisible();
- await page.getByRole('article').filter({hasText:'Studio Headphones'}).getByRole('button',{name:'Add to cart'}).click();
+ await page.locator('article').filter({hasText:'Studio Headphones'}).getByRole('button',{name:'Add to cart'}).click();
  await page.getByRole('button',{name:'Cart (1)'}).click();
  await expect(page.getByRole('heading',{name:'Total: $89.00'})).toBeVisible();
  await page.getByRole('button',{name:'Place demo order'}).click();
