@@ -4,6 +4,18 @@
 
 A full-stack e-commerce portfolio application built with React, TypeScript, Express and PostgreSQL.
 
+## Application preview
+
+### Storefront
+
+![Cartify storefront](storefront.png)
+
+### Administrator dashboard
+
+![Cartify administrator dashboard](admin.png)
+
+Both screenshots were captured during the successful CI #13 Playwright browser tests.
+
 ## Features
 - Searchable product catalog and category filters
 - Shopping cart with quantity controls
